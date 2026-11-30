@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1260-shift-2d-grid](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1260-shift-2d-grid) |
 | [1352-product-of-the-last-k-numbers](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1480-running-sum-of-1d-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2942-find-words-containing-character](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/2942-find-words-containing-character) |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0205-isomorphic-strings](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/0205-isomorphic-strings) |
 | [0771-jewels-and-stones](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/0771-jewels-and-stones) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
+| [1357-apply-discount-every-n-orders](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1357-apply-discount-every-n-orders) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Counting
@@ -191,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |

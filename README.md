@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0877-stone-game](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 | [1903-largest-odd-number-in-string](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1922-count-good-numbers) |
 | [3360-stone-removal-game](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -219,4 +220,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/VaibhavDhanani/Problem-Solving/tree/master/1922-count-good-numbers) |
 <!---LeetCode Topics End-->
